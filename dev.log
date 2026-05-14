@@ -1,0 +1,18 @@
+
+> beagent@1.0.0 dev
+> next dev
+
+⚠ Port 3000 is in use by process 3748, using available port 3001 instead.
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.0.200:3001
+✓ Ready in 671ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          3748
+- Dir:          D:\Users\User\Desktop\תכנות\beAgent
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 3748 /F to stop it.
+[?25h
